@@ -1,0 +1,90 @@
+{
+  "title": "Bài thu hoạch cuối môn AI",
+  "sections": [
+    {
+      "question": "Câu 1",
+      "title": "3 công cụ AI sử dụng thường xuyên",
+      "tools": [
+        {
+          "name": "ChatGPT",
+          "uses": [
+            "Học tiếng Anh",
+            "Giải thích từ vựng",
+            "Viết kịch bản video ngắn",
+            "Lên ý tưởng nội dung",
+            "Nghiên cứu Marketing",
+            "Phân tích và tối ưu prompt"
+          ]
+        },
+        {
+          "name": "Antigravity",
+          "uses": [
+            "Xây dựng giao diện ứng dụng",
+            "Hỗ trợ viết chức năng ứng dụng",
+            "Chỉnh sửa giao diện người dùng",
+            "Rút ngắn thời gian phát triển sản phẩm"
+          ]
+        },
+        {
+          "name": "Stitch",
+          "uses": [
+            "Thiết kế giao diện ứng dụng",
+            "Chuyển mô tả thành thiết kế trực quan",
+            "Xây dựng bố cục và trải nghiệm người dùng",
+            "Tạo bản mẫu thử nghiệm UI/UX"
+          ]
+        }
+      ]
+    },
+    {
+      "question": "Câu 2",
+      "title": "Sự thay đổi sau khi ứng dụng AI",
+      "summary": [
+        "Tăng tốc quy trình làm video",
+        "Hỗ trợ lên ý tưởng và viết kịch bản",
+        "Hỗ trợ học tiếng Anh qua ví dụ thực tế",
+        "Tăng sự tự tin khi thực hiện dự án mới"
+      ]
+    },
+    {
+      "question": "Câu 3",
+      "title": "Điều tâm đắc nhất",
+      "insight": "AI không thay thế con người mà giúp con người làm việc hiệu quả hơn.",
+      "lessons": [
+        "Chất lượng kết quả phụ thuộc vào prompt",
+        "Biết đặt câu hỏi quan trọng hơn biết dùng công cụ",
+        "Cần kiểm chứng kết quả AI"
+      ]
+    },
+    {
+      "question": "Câu 4",
+      "title": "Các sản phẩm đã hoàn thiện",
+      "products": [
+        {
+          "name": "AoVie",
+          "type": "Ứng dụng",
+          "url": "https://avie-main.vercel.app/"
+        },
+        {
+          "name": "Trò chơi Con Ong",
+          "type": "Game",
+          "url": "https://trucly88.netlify.app/"
+        },
+        {
+          "name": "Video AI kể chuyện",
+          "type": "Video AI"
+        }
+      ]
+    },
+    {
+      "question": "Câu 5",
+      "title": "Các vấn đề còn băn khoăn",
+      "topics": [
+        "Triển khai ứng dụng và cơ sở dữ liệu",
+        "Tối ưu prompt và giao tiếp với AI",
+        "Digital Marketing thực chiến",
+        "Phương pháp học công cụ AI mới"
+      ]
+    }
+  ]
+}
